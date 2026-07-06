@@ -124,7 +124,7 @@ The model loads once at server startup (not per-request) via FastAPI's `startup`
 ![FastAPI /generate response](results/fastapi_generate.png)
 ![FastAPI /generate_batch response](results/fastapi_generate_batch.png)
 
----git
+
 
 ## Key takeaways
 
